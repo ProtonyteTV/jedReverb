@@ -1,5 +1,5 @@
 {
-  "version": "27.0.1",
+  "version": "27.0",
   "changelog": "jedReverb 27.0 brings the new jedUI 6 design shared with jedToolKit and jedLoft. New: reverb room picker with an Off option, Tape Mode, Sleep Timer, WAV export, custom presets, skip and loop controls, and Lock Screen controls. Also includes important audio and export fixes. Recommended for all users.",
   "url": "https://github.com/ProtonyteTV/jedReverb/releases"
 }
